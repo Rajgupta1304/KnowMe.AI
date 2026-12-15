@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>knowme.ai | Raj's Personal AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='index.css') }}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <div class="logo-icon">✦</div>
+        knowMe.AI
+      </div>
+
+      <div class="status">
+        <span class="status-dot"></span>
+        AI ASSISTANT ONLINE
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="tag">✦ RAJ'S PERSONAL AI ASSISTANT</div>
+
+      <h1>
+        Get to know me.<br />
+        <span class="gradient">Just ask anything.</span>
+      </h1>
+
+      <p class="subtitle">
+        Ask my AI assistant and discover everything about my professional
+        journey, my experience, technical skills, projects or education?
+      </p>
+    </section>
+
+    <main class="main">
+      <!-- QUESTION FIELD -->
+      <section class="panel">
+        <div class="panel-heading">
+          <div class="panel-icon">💬</div>
+          <div>
+            <h3>Ask me a question</h3>
+            <p>What would you like to know about me?</p>
+          </div>
+        </div>
+
+        <textarea
+          id="question"
+          placeholder="e.g. What are your technical skills and recent projects?"
+        ></textarea>
+
+        <div class="bottom">
+          <span class="hint">↵ Ctrl + Enter to submit</span>
+          <button id="askBtn" onclick="askQuestion()">Ask knowme.ai ↗</button>
+        </div>
+
+        <div class="loading" id="loading">
+          <span>✦</span>
+          Generating your answer
+          <span class="dots"> <span>.</span><span>.</span><span>.</span> </span>
+        </div>
+
+        <div class="suggestions">
+          <button onclick="suggest('Tell me about your technical skills')">
+            Technical Skills
+          </button>
+          <button onclick="suggest('Tell me about your projects')">
+            My Projects
+          </button>
+          <button onclick="suggest('What is your educational background?')">
+            Education
+          </button>
+          <button onclick="suggest('Tell me about your experience')">
+            Experience
+          </button>
+        </div>
+      </section>
+
+      <!-- ANSWER FIELD -->
+      <section class="panel answer-panel">
+        <div class="panel-heading">
+          <div class="panel-icon">✧</div>
+          <div>
+            <h3>KnowMe.AI Response</h3>
+            <p>Your answer, powered by my resume and AI</p>
+          </div>
+        </div>
+
+        <div id="answer" class="empty">
+          Your answer will appear here.
+          Ask me something to get started!
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Built with ❤️ by <span>Raj Gupta</span>
+      · © 2026 knowme.ai
+    </footer>
+  </body>
+  <script src="{{ url_for('static', path='index.js') }}"></script>
+</html>

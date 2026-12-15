@@ -1,0 +1,26 @@
+[project]
+name = "knowmeai"
+version = "0.1.0"
+description = "KnowMe.AI is an AI-powered assistant that answers questions about a person's background, skills, projects, and experience. Instead of reading a long resume, anyone can simply ask and get instant, conversational answers."
+readme = "README.md"
+authors = [
+    { name = "Raj Gupta", email = "rajguptaofficial98@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.166.0",
+    "groq>=1.7.0",
+    "jinja2>=3.1.6",
+    "pydantic>=2.14.4",
+    "pypdf>=7.3.1",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+knowmeai = "knowmeai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

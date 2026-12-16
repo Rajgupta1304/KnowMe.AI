@@ -1,5 +1,5 @@
 // Change this URL to match your FastAPI endpoint
-const API_URL = "https://knowme-ai-1.onrender.com/ask";
+const API_URL = "https://knowme-ai-1.onrender.com/chat";
 const questionInput = document.getElementById("question");
 const answerBox = document.getElementById("answer");
 const askBtn = document.getElementById("askBtn");
